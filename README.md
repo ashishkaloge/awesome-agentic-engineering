@@ -97,9 +97,9 @@ collection of links.
 
 ## Cursor
 
-- [Cursor Cloud Agents](https://cursor.com/docs/cloud-agent) - Runs parallel agents in isolated cloud machines that can build and test changes.
+- [Cursor Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent) - Runs parallel agents for Cursor (now Grok Build) in isolated cloud machines that can build and test changes.
 - [Cursor Documentation](https://docs.grok.com/build) - Covers editor setup, agents, rules, and model configuration for Cursor (now Grok Build).
-- [Cursor MCP](https://cursor.com/docs/mcp) - Connects external tools and data sources to Cursor through MCP.
+- [Cursor MCP](https://docs.grok.com/build/agents-window/mcp) - Connects external tools and data sources to Cursor (now Grok Build) through MCP.
 - [Grok Build Terminal UI](https://docs.grok.com/build/overview) - Runs Grok Build in a terminal as the `grok` command, with interactive and headless sessions.
 
 ## MCP Servers
