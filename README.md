@@ -74,7 +74,7 @@ collection of links.
 - [AGENTS.md](https://agents.md/) - Defines a simple project instruction file for coding agents.
 - [Claude Code Memory](https://code.claude.com/docs/en/memory) - Shows how Claude Code loads project, user, and local memory files.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines) - Packages portable behavioral rules for Claude Code, Cursor, and AGENTS.md consumers.
-- [Cursor Rules](https://cursor.com/docs/rules) - Describes project, user, and team rules and AGENTS.md support in Cursor.
+- [Cursor Rules](https://docs.grok.com/build/agents-window/rules) - Describes project, user, and team rules and AGENTS.md support in Cursor (now Grok Build).
 - [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988) - Benchmarks how generated and developer-written repository instructions affect coding-agent task success and inference cost.
 
 ## Claude Code
@@ -97,10 +97,10 @@ collection of links.
 
 ## Cursor
 
-- [Cursor CLI](https://cursor.com/docs/cli/overview) - Runs Cursor agent workflows and editor commands from a terminal.
-- [Cursor Cloud Agents](https://cursor.com/docs/cloud-agent) - Runs parallel agents in isolated cloud machines that can build and test changes.
-- [Cursor Documentation](https://cursor.com/docs) - Covers editor setup, agents, rules, and model configuration.
-- [Cursor MCP](https://cursor.com/docs/mcp) - Connects external tools and data sources to Cursor through MCP.
+- [Cursor Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent) - Runs parallel agents for Cursor (now Grok Build) in isolated cloud machines that can build and test changes.
+- [Cursor Documentation](https://docs.grok.com/build) - Covers editor setup, agents, rules, and model configuration for Cursor (now Grok Build).
+- [Cursor MCP](https://docs.grok.com/build/agents-window/mcp) - Connects external tools and data sources to Cursor (now Grok Build) through MCP.
+- [Grok Build Terminal UI](https://docs.grok.com/build/overview) - Runs Grok Build in a terminal as the `grok` command, with interactive and headless sessions.
 
 ## MCP Servers
 
