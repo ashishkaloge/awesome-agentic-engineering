@@ -30,9 +30,17 @@ links and descriptions against their current sources.
 
 Choose a starting point based on what went wrong in your last coding session.
 
-**The agent ignored a project rule.** Check the agent's documentation in
-Agent Rules And Memories before adding another instruction. Look for a
-nearer rule that applies only to the directory you're editing.
+**The agent ignored a project rule.** Pick a file, record the directory
+where you launched the agent and check the matching rule. For example,
+suppose the repository root says to use pnpm and `src/AGENTS.md` says
+to use npm. Open `src/checkout.ts` with Codex CLI launched from the root,
+then repeat from `src`. Ask which instruction files apply without running
+an install. The second launch includes the nested file on the path.
+
+Keep the target fixed when comparing agents. In Claude Code, look for a
+project `CLAUDE.md` that changes the `AGENTS.md` fallback. In Cursor,
+check whether the file matches the rule's glob. See Agent Rules And
+Memories for the format each tool expects.
 
 **A tool is missing.** Use MCP Inspector to list the tools the server
 actually exposes. Compare that list with what your client can see.
@@ -185,8 +193,10 @@ collection of links.
 
 ## Related Public Projects
 
-- [Agent Cost Guard](https://github.com/ashishkaloge/agent-cost-guard) - Local hook that stops supported cloud-cost commands proposed by coding agents until a person approves.
-- [Agent Policy Map](https://github.com/ashishkaloge/agent-policy-map) - Models documented instruction discovery for the same file across Codex CLI, Claude Code, Cursor IDE, and GitHub Copilot CLI.
+These projects share a maintainer with this list.
+
+- [Agent Cost Guard](https://github.com/ashishkaloge/agent-cost-guard) - Shows how Claude Code asks for approval and Codex blocks a proposed Terraform apply through local hooks.
+- [Agent Policy Map](https://github.com/ashishkaloge/agent-policy-map/tree/main/fixtures/compare/checkout) - Compares AGENTS.md, CLAUDE.md, Cursor rules and Copilot instructions for the same TypeScript file from two launch directories.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines#readme) - Reusable rules for coding agents working in real repositories.
 - [Production Launch Prompts](https://github.com/ashishkaloge/production-launch-prompts) - Review prompts and scorecards for checking software before launch.
 - [Trim Instructions](https://github.com/ashishkaloge/coding-agent-guidelines/tree/main/skills/trim-instructions) - Reviews AGENTS.md and CLAUDE.md for repeated instructions and proposes a diff that preserves approval rules.
