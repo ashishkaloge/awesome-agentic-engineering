@@ -67,6 +67,7 @@ collection of links.
 - [OpenCode](https://opencode.ai/) - Offers a terminal coding agent with pluggable model providers and project-aware workflows.
 - [Orbi](https://github.com/orbi-build/orbi) - Turns labelled GitHub issues into pull requests, reviews them in a separate session against the acceptance criteria, then merges and tags a release.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Coordinates installed coding agents such as Claude Code, Codex, and OpenCode as local sessions from a desktop project workspace.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel in separate Docker containers and Git worktrees to turn labeled GitHub issues into reviewable pull requests.
 - [SCODE](https://github.com/sidra-ai-development/scode) - Provides an open-source terminal coding runtime with persistent sessions, file and shell tools, MCP support, and cloud or local models.
 - [yylo](https://github.com/yylo-dev/yylo) - Provides an open-source command-line orchestrator that drives coding agents through typed task, validation, merge, and release-readiness workflows.
 
