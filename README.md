@@ -1,8 +1,8 @@
 # Awesome AI Coding Agent Engineering [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-An opinionated, reviewed guide to building reliable AI coding agents. It
-focuses on repository rules, coding workflows, tool connections, verification,
-and safe execution instead of trying to list every AI agent resource.
+A curated guide to using Claude Code, Codex and other AI coding agents in
+real repositories. Find instructions, MCP servers, testing tools and review
+workflows for a change you can verify.
 
 **Last reviewed:** October 8, 2026. Reviews are manual; each review checks the
 links and descriptions against their current sources.
@@ -28,20 +28,22 @@ links and descriptions against their current sources.
 
 ## Start Here
 
-Use these six topics as a practical path from agent setup to safe execution
-and verification:
+Choose a starting point based on what went wrong in your last coding session.
 
-**Project instructions.** Give the agent clear repository rules and durable context.
+**The agent ignored a project rule.** Check the agent's documentation in
+Agent Rules And Memories before adding another instruction. Look for a
+nearer rule that applies only to the directory you're editing.
 
-**Coding workflow.** Learn a repository-aware working loop from an agent provider.
+**A tool is missing.** Use MCP Inspector to list the tools the server
+actually exposes. Compare that list with what your client can see.
 
-**Permission boundaries.** Understand sandboxing, approvals, and command execution.
+**The patch looks right but the bug remains.** Reproduce the bug with a
+test that fails on the original code. Run the same test on the patch and
+attach both results to the pull request.
 
-**Tool connections.** Expose tools and context through MCP, then inspect them.
-
-**Verification.** Test the changed system instead of trusting generated code.
-
-**Security.** Check secrets, dependencies, and execution risk before release.
+**A task needs more permissions.** Check the sandbox settings and grant
+only the access needed for this task. Review the proposed command before
+allowing it to use a credential.
 
 ## How This List Is Curated
 
@@ -185,9 +187,9 @@ collection of links.
 
 - [Agent Cost Guard](https://github.com/ashishkaloge/agent-cost-guard) - Local hook that stops supported cloud-cost commands proposed by coding agents until a person approves.
 - [Agent Policy Map](https://github.com/ashishkaloge/agent-policy-map) - Models documented instruction discovery for the same file across Codex CLI, Claude Code, Cursor IDE, and GitHub Copilot CLI.
-- [Awesome Agent Instructions](https://github.com/ashishkaloge/awesome-agent-instructions) - Patterns and a skill for reviewing and simplifying coding-agent instructions while preserving project constraints.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines#readme) - Reusable rules for coding agents working in real repositories.
 - [Production Launch Prompts](https://github.com/ashishkaloge/production-launch-prompts) - Review prompts and scorecards for checking software before launch.
+- [Trim Instructions](https://github.com/ashishkaloge/coding-agent-guidelines/tree/main/skills/trim-instructions) - Reviews AGENTS.md and CLAUDE.md for repeated instructions and proposes a diff that preserves approval rules.
 
 ## Contributing
 
