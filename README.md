@@ -196,10 +196,10 @@ collection of links.
 These projects share a maintainer with this list.
 
 - [Agent Cost Guard](https://github.com/ashishkaloge/agent-cost-guard) - Shows how Claude Code asks for approval and Codex blocks a proposed Terraform apply through local hooks.
-- [Agent Policy Map](https://github.com/ashishkaloge/agent-policy-map/tree/main/fixtures/compare/checkout) - Compares AGENTS.md, CLAUDE.md, Cursor rules and Copilot instructions for the same TypeScript file from two launch directories.
+- [Agent Policy Map](https://github.com/ashishkaloge/agent-policy-map/blob/main/fixtures/compare/checkout/README.md) - Compares AGENTS.md, CLAUDE.md, Cursor rules and Copilot instructions for the same TypeScript file from two launch directories.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines#readme) - Reusable rules for coding agents working in real repositories.
 - [Production Launch Prompts](https://github.com/ashishkaloge/production-launch-prompts) - Review prompts and scorecards for checking software before launch.
-- [Trim Instructions](https://github.com/ashishkaloge/coding-agent-guidelines/tree/main/skills/trim-instructions) - Reviews AGENTS.md and CLAUDE.md for repeated instructions and proposes a diff that preserves approval rules.
+- [Trim Instructions](https://github.com/ashishkaloge/coding-agent-guidelines/blob/main/skills/trim-instructions/SKILL.md) - Reviews AGENTS.md and CLAUDE.md for repeated instructions and proposes a diff that preserves approval rules.
 
 ## Contributing
 
