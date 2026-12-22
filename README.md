@@ -88,6 +88,7 @@ collection of links.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines) - Packages portable behavioral rules for Claude Code, Cursor, and AGENTS.md consumers.
 - [Cursor Rules](https://docs.grok.com/build/agents-window/rules) - Describes project, user, and team rules and AGENTS.md support in Cursor (now Grok Build).
 - [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988) - Benchmarks how generated and developer-written repository instructions affect coding-agent task success and inference cost.
+- [Trodden](https://github.com/pzzaworks/trodden) - Reads coding agent session logs, finds the files agents looked for and never found, and writes signs to the real ones for the next session. Maintained by [@pzzaworks](https://github.com/pzzaworks).
 
 ## Claude Code
 
@@ -149,6 +150,7 @@ collection of links.
 - [Agent QA](https://github.com/vostride/agent-qa) - Runs natural-language web and mobile regression tests with persistent memory through CLI and MCP interfaces.
 - [agent-guard](https://github.com/hahahahahahahahah6/agent-guard) - Blocks test tampering edits and risky outbound commands through Claude Code, Codex CLI, and Gemini CLI hooks. Maintained by [@hahahahahahahahah6](https://github.com/hahahahahahahahah6).
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - Analyzes local AI coding agent sessions for estimated cost, token use, elapsed time, and slow run details. Maintained by [@luoyuctl](https://github.com/luoyuctl).
+- [Byheart](https://github.com/pzzaworks/byheart) - Tells code a coding agent looked up from code it wrote from memory, and checks the remembered imports against the installed packages. Maintained by [@pzzaworks](https://github.com/pzzaworks).
 - [Jest](https://jestjs.io/) - Runs JavaScript tests with snapshots, mocks, and watch mode.
 - [Mneme](https://github.com/MnemeHQ/mneme) - Checks proposed code changes against declared architectural rules through agent integrations and CI. Maintained by [@TheoV823](https://github.com/TheoV823).
 - [OpenAI Evals](https://github.com/openai/evals) - Provides a framework for measuring model behavior and task performance.
@@ -156,6 +158,7 @@ collection of links.
 - [Playwright](https://playwright.dev/) - Automates browser testing across Chromium, Firefox, and WebKit.
 - [pytest](https://docs.pytest.org/en/stable/) - Runs Python tests with fixtures, parametrization, and plugin support.
 - [SWE-bench](https://www.swebench.com/) - Benchmarks coding agents on real-world software engineering tasks.
+- [Unsaid](https://github.com/pzzaworks/unsaid) - Gives one prompt to several coding agents, or to one agent several times, and lists the decisions the prompt left open. Maintained by [@pzzaworks](https://github.com/pzzaworks).
 - [Vitest](https://vitest.dev/) - Provides a fast Vite-native test runner for JavaScript and TypeScript projects.
 
 ## Security And Sandboxing
