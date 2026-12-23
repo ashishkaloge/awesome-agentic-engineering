@@ -160,6 +160,7 @@ collection of links.
 
 ## Security And Sandboxing
 
+- [Beacon Firewall](https://beaconfirewall.com) - Checks AI agent tool outputs, emails, documents, and MCP tool descriptions for hidden instructions offline before the agent acts.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Detects secrets and credentials in Git repositories and files.
 - [GitHub Secret Scanning](https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning) - Detects committed secrets and supported token patterns in repositories.
 - [npmscan](https://github.com/salemalem/npmscan-mcp-plugin) - Lets coding agents check npm packages for malware, known vulnerabilities, maintainer changes, and install scripts before installing them, through a remote MCP server and agent skills. Maintained by [@salemalem](https://github.com/salemalem).
