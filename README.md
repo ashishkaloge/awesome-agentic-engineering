@@ -186,6 +186,7 @@ collection of links.
 ## Learning Resources
 
 - [AI Engineering](https://www.oreilly.com/library/view/ai-engineering/9781098166298/) - Teaches production practices for building applications with foundation models.
+- [CLAUDE.md vs AGENTS.md: which file each agent reads](https://orbi.build/blog/claude-md-vs-agents-md/) - Tested comparison across Claude Code, Codex, and Pi in 12 repos: which file each agent actually reads when both are present.
 - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/) - Teaches agent concepts, tools, memory, and evaluation with hands-on examples.
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/specification) - Documents MCP protocol concepts for tools, resources, prompts, and transports.
 - [OpenAI Agents Guide](https://developers.openai.com/api/docs/guides/agents) - Covers OpenAI agent design, tool use, guardrails, and orchestration.
