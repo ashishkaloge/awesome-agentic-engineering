@@ -120,6 +120,7 @@ collection of links.
 - [deed.page MCP](https://deed.page/docs) - Lets coding agents publish generated HTML or a static build to a live `<slug>.deed.page` URL over remote MCP or one HTTP PUT.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Provides a Python framework for building MCP servers and clients.
 - [Magic Hour MCP](https://magichour.ai/mcp) - Lets Codex CLI and Claude Code generate and edit media for apps and docs over Streamable HTTP, such as an illustrated thumbnail embedded in a project README.
+- [MartLLM MCP](https://martllm.com/docs/mcp?ref=agent:awesome-agentic-engineering) - Lets coding agents look up, price and generate images, video, music and speech over Streamable HTTP, with a keyless read-only endpoint for pricing and `max_cost` refusing a request before any charge.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Debugs MCP servers through an interactive developer tool.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Implements the protocol for Python MCP servers and clients.
 - [MCP Servers Repository](https://github.com/modelcontextprotocol/servers) - Lists reference and community MCP server implementations.
