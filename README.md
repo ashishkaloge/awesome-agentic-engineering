@@ -119,6 +119,7 @@ collection of links.
 - [CurlShot MCP](https://curlshot.com/docs/guides/ai-agents) - Lets coding agents screenshot a deployed or preview URL in a real browser to check UI changes over remote MCP.
 - [deed.page MCP](https://deed.page/docs) - Lets coding agents publish generated HTML or a static build to a live `<slug>.deed.page` URL over remote MCP or one HTTP PUT.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Provides a Python framework for building MCP servers and clients.
+- [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) - Exposes 12 read-only tools over zero-auth Streamable HTTP MCP (`https://healthvietnam.com/mcp`) covering 60 stateless clinical calculators, 52 health quiz methodologies, and 134,700+ Vietnam medical facilities (Zero-PHI, educational reference only).
 - [Magic Hour MCP](https://magichour.ai/mcp) - Lets Codex CLI and Claude Code generate and edit media for apps and docs over Streamable HTTP, such as an illustrated thumbnail embedded in a project README.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Debugs MCP servers through an interactive developer tool.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - Implements the protocol for Python MCP servers and clients.
