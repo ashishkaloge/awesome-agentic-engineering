@@ -88,6 +88,7 @@ collection of links.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines) - Packages portable behavioral rules for Claude Code, Cursor, and AGENTS.md consumers.
 - [Cursor Rules](https://docs.grok.com/build/agents-window/rules) - Describes project, user, and team rules and AGENTS.md support in Cursor (now Grok Build).
 - [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988) - Benchmarks how generated and developer-written repository instructions affect coding-agent task success and inference cost.
+- [Strata Sample](https://github.com/Zerokool1986/Strata-sample) - Provides a plain-Markdown knowledge system for coding agents with typed entries carrying status and provenance, superseded facts kept readable, and templates plus a worked example; free sample under a custom license (commercial use and free redistribution with credit, no resale).
 
 ## Claude Code
 
