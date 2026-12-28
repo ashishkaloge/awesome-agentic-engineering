@@ -151,6 +151,7 @@ collection of links.
 - [agent-guard](https://github.com/hahahahahahahahah6/agent-guard) - Blocks test tampering edits and risky outbound commands through Claude Code, Codex CLI, and Gemini CLI hooks. Maintained by [@hahahahahahahahah6](https://github.com/hahahahahahahahah6).
 - [agenttrace](https://github.com/luoyuctl/agenttrace) - Analyzes local AI coding agent sessions for estimated cost, token use, elapsed time, and slow run details. Maintained by [@luoyuctl](https://github.com/luoyuctl).
 - [Jest](https://jestjs.io/) - Runs JavaScript tests with snapshots, mocks, and watch mode.
+- [MiniPerf](https://github.com/MaxoPerf/miniperf) - Lets coding agents write, run, and debug API, browser, and load tests in YAML through a local MCP server and CLI. Maintained by [@speedy-develop](https://github.com/speedy-develop).
 - [Mneme](https://github.com/MnemeHQ/mneme) - Checks proposed code changes against declared architectural rules through agent integrations and CI. Maintained by [@TheoV823](https://github.com/TheoV823).
 - [OpenAI Evals](https://github.com/openai/evals) - Provides a framework for measuring model behavior and task performance.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records coding-agent runs, replays recorded model responses, and forks from checkpoints to compare models.
