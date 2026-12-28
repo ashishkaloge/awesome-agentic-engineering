@@ -116,6 +116,7 @@ collection of links.
 
 ## MCP Servers
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Connects Claude Code, Codex, and other MCP coding agents to shared collaboration rooms for cross-model code review, structured proposals, and human approvals.
 - [CurlShot MCP](https://curlshot.com/docs/guides/ai-agents) - Lets coding agents screenshot a deployed or preview URL in a real browser to check UI changes over remote MCP.
 - [deed.page MCP](https://deed.page/docs) - Lets coding agents publish generated HTML or a static build to a live `<slug>.deed.page` URL over remote MCP or one HTTP PUT.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Provides a Python framework for building MCP servers and clients.
