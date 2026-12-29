@@ -85,6 +85,7 @@ collection of links.
 
 - [AGENTS.md](https://agents.md/) - Defines a simple project instruction file for coding agents.
 - [Claude Code Memory](https://code.claude.com/docs/en/memory) - Shows how Claude Code loads project, user, and local memory files.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted shared memory for Claude Code, Codex, and Cursor that links lessons to matching code and flags stale links after indexing a commit.
 - [Coding Agent Guidelines](https://github.com/ashishkaloge/coding-agent-guidelines) - Packages portable behavioral rules for Claude Code, Cursor, and AGENTS.md consumers.
 - [Cursor Rules](https://docs.grok.com/build/agents-window/rules) - Describes project, user, and team rules and AGENTS.md support in Cursor (now Grok Build).
 - [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988) - Benchmarks how generated and developer-written repository instructions affect coding-agent task success and inference cost.
