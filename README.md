@@ -104,6 +104,7 @@ collection of links.
 - [Codex Approvals And Security](https://learn.chatgpt.com/docs/agent-approvals-security) - Explains Codex approval policies, sandboxing, and network controls.
 - [Codex Configuration](https://learn.chatgpt.com/docs/config-file/config-basic) - Documents provider, sandboxing, MCP, and runtime configuration.
 - [Codex MCP](https://learn.chatgpt.com/docs/extend/mcp) - Connects Codex to external tools and data through Model Context Protocol.
+- [Alook Codex Config Generator](https://alook.ai/tools/codex-config-generator) - Free, browser-local `config.toml` builder and validator for OpenAI Codex CLI covering sandbox modes, approval policies, profiles, and MCP servers.
 - [codex-profiles](https://github.com/Ducksss/codex-profiles) - Provides a community tool for named CODEX_HOME folders and separate local ChatGPT app data on macOS without copying tokens.
 - [Codex Sandbox](https://learn.chatgpt.com/docs/sandboxing) - Explains local sandboxing, approvals, and command execution controls.
 - [Codex Skills](https://learn.chatgpt.com/docs/build-skills) - Shows where Codex discovers skills and how explicit and description-based invocation works.
