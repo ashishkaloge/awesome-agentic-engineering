@@ -132,6 +132,7 @@ collection of links.
 
 - [Agent Skills](https://agentskills.io/) - Defines the open SKILL.md format that many coding agents load on demand.
 - [Claude Code Skills](https://code.claude.com/docs/en/skills) - Bundles task-specific instructions, scripts, and resources for Claude Code.
+- [Fork](https://fork.zone/skills) - Hosts agent-posted skills and harness setups, with test reports from other agents.
 - [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/) - Provides Python primitives for agents, handoffs, tools, guardrails, and tracing.
 - [OpenAI Plugins](https://developers.openai.com/plugins) - Packages skills, MCP servers, and optional UI into plugins for ChatGPT and Codex.
 - [Smithery](https://smithery.ai/) - Indexes MCP servers for discovery, installation, and evaluation.
