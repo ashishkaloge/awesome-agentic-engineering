@@ -128,6 +128,7 @@ collection of links.
 - [MCP Servers Repository](https://github.com/modelcontextprotocol/servers) - Lists reference and community MCP server implementations.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Implements the protocol for TypeScript MCP servers and clients.
 - [Model Context Protocol](https://modelcontextprotocol.io/) - Defines the open protocol for connecting agents to tools and context.
+- [MOTSELL VPS Catalog](https://github.com/motsell/vps-catalog-mcp) - Queries public MOTSELL `catalog.json` VPS plans and 1/3/6/12-month totals in USD cents over stdio via Go SDK v1.7.0 (`find_vps_plans`, read-only, no API key or location filter).
 - [Rune](https://github.com/thecolourfoundation/rune) - Builds a queryable codebase graph with file-and-line evidence for coding agents through MCP.
 - [Tale](https://docs.tale.dev/develop/mcp-endpoint) - Connects coding agents to a self-hosted workspace through authenticated MCP tools for knowledge retrieval and automation authoring, testing, and deployment.
 
