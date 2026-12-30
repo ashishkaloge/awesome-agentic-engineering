@@ -143,6 +143,7 @@ collection of links.
 
 - [CodeRabbit](https://www.coderabbit.ai/) - Reviews pull requests with AI-assisted summaries and inline suggestions.
 - [Danger JS](https://danger.systems/js/) - Automates pull-request checks and review comments from JavaScript or TypeScript.
+- [Depot Review Agents](https://depot.dev/docs/review-agents/overview) - Runs AI reviewers you define in cloud sandboxes, where they can build and test a change before posting results as GitHub checks.
 - [GitHub Pull Request Reviews](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests) - Documents review states, comments, and requested changes on GitHub.
 - [Reviewdog](https://github.com/reviewdog/reviewdog) - Reports linter and analyzer findings directly on pull requests.
 - [Sourcegraph Cody](https://sourcegraph.com/docs/cody) - Helps Sourcegraph Enterprise users understand, edit, and review code with code-search context.
