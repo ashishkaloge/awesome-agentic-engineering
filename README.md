@@ -130,6 +130,7 @@ collection of links.
 - [Model Context Protocol](https://modelcontextprotocol.io/) - Defines the open protocol for connecting agents to tools and context.
 - [Rune](https://github.com/thecolourfoundation/rune) - Builds a queryable codebase graph with file-and-line evidence for coding agents through MCP.
 - [Tale](https://docs.tale.dev/develop/mcp-endpoint) - Connects coding agents to a self-hosted workspace through authenticated MCP tools for knowledge retrieval and automation authoring, testing, and deployment.
+- [TestMu Embody](https://github.com/LambdaTest/embody) - Leases coding agents a Mac, Linux VM, iOS Simulator, Android emulator, or real phone over remote MCP to install a build, operate it, and read device logs.
 
 ## Skills And Plugins
 
