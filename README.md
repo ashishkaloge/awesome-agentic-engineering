@@ -121,6 +121,7 @@ collection of links.
 - [CurlShot MCP](https://curlshot.com/docs/guides/ai-agents) - Lets coding agents screenshot a deployed or preview URL in a real browser to check UI changes over remote MCP.
 - [deed.page MCP](https://deed.page/docs) - Lets coding agents publish generated HTML or a static build to a live `<slug>.deed.page` URL over remote MCP or one HTTP PUT.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - Provides a Python framework for building MCP servers and clients.
+- [GenPlenty MCP](https://github.com/CreativeValue/genplenty-mcp) - Lets a coding agent quote an image job before spending credits and reuse the result as the first frame of a demo clip.
 - [Magic Hour MCP](https://magichour.ai/mcp) - Lets Codex CLI and Claude Code generate and edit media for apps and docs over Streamable HTTP, such as an illustrated thumbnail embedded in a project README.
 - [MartLLM MCP](https://martllm.com/docs/mcp) - Lets coding agents look up, price and generate images, video, music and speech over Streamable HTTP, with a keyless read-only endpoint for pricing and `max_cost` refusing a request before any charge.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Debugs MCP servers through an interactive developer tool.
